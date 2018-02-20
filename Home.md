@@ -1,1 +1,2 @@
-Welcome to the "The Miraculous Kitchen" wiki! "The Miraculous Kitchen" is a text-based game that is about going around your kitchen, gathering ingredients, and creating new types of food with the ingredients! More information about the game will be added here!
+# **<font face="Times New Roman">The Miraculous Kitchen**
+     <font face="Times New Roman">Welcome to the "The Miraculous Kitchen" wiki! "The Miraculous Kitchen" is a text-based game that is about going around your kitchen, gathering ingredients, and creating new types of food with the ingredients! More information about the game will be added here!
